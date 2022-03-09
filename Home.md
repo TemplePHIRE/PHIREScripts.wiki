@@ -1,8 +1,11 @@
 Useful link and repositories 
 
-# Data Manipulation/Analysis/Visualization
+# Data Manipulation
 - [Mito](https://www.trymito.io/)
 - [PandasGUI](https://github.com/adrotog/PandasGUI)
+
+# Data Analysis
+- [PyActigraphy](https://github.com/ghammad/pyActigraphy)
 
 # Nonwear
 - [CNN Non-Wear Time](https://github.com/shaheen-syed/CNN-Non-Wear-Time-Algorithm)
