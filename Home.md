@@ -1,5 +1,8 @@
 Useful link and repositories 
 
+# Awesome Links
+- [Awesome Time Series](https://github.com/lmmentel/awesome-time-series)
+
 # Data Manipulation
 - [Mito](https://www.trymito.io/)
 - [PandasGUI](https://github.com/adrotog/PandasGUI)
