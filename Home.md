@@ -7,6 +7,10 @@ Useful link and repositories
 # Data Analysis
 - [PyActigraphy](https://github.com/ghammad/pyActigraphy)
 
+# Feature Engineering and Extraction
+- [Feature Tools](https://featuretools.alteryx.com/en/stable/index.html)
+- [TSFEL](https://tsfel.readthedocs.io/en/latest/)
+
 # Nonwear
 - [CNN Non-Wear Time](https://github.com/shaheen-syed/CNN-Non-Wear-Time-Algorithm)
 
